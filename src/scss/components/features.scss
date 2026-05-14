@@ -5,23 +5,14 @@
 
 .features-bg-wrapper {
   padding-top: 64px;
-  padding-bottom: 80px;
 
   @include media(desktop) {
   }
 }
 
 .features-container {
-  @include media(desktop) {
-  }
-}
+  padding: 0;
 
-.features-title-wrapper {
-  @include media(desktop) {
-  }
-}
-
-.features-title {
   @include media(desktop) {
   }
 }
@@ -31,16 +22,34 @@
   }
 }
 
+.features-text-wrapper {
+  padding: 0 16px;
+  margin-bottom: 56px;
+
+  @include media(desktop) {
+    padding: 0 120px;
+    margin-bottom: 64px;
+  }
+}
+
 .features-list-text {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
-  font-size: 24px;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
+  font-size: 16px;
   line-height: 1.5;
   text-align: center;
-  color: #6b7280;
+  color: #f5f5f5;
   margin-bottom: 48px;
 
   @include media(desktop) {
+  }
+}
+
+.features-br {
+  display: none;
+
+  @include media(desktop) {
+    display: block;
   }
 }
 
@@ -50,19 +59,17 @@
   justify-content: center;
   align-items: stretch;
   gap: 16px 19px;
-  margin-bottom: 64px;
 
   @include media(desktop) {
     gap: 32px;
-    margin-bottom: 38px;
   }
 }
 
 .features-list-item {
-  background: linear-gradient(180deg, #b6d8f8 0%, #285465 100%);
-  border: 1px solid #c7d2e0;
-  border-radius: 999px;
-  padding: 38px 24px;
+  background: linear-gradient(180deg, #333 0%, #252525 100%);
+  border: 1px solid #252525;
+  border-radius: 8px;
+  padding: 29px 25px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -71,7 +78,7 @@
   max-width: 160px;
 
   @include media(desktop) {
-    padding: 48px 30px;
+    padding: 43px 29px;
     max-width: 200px;
   }
 }
@@ -82,31 +89,22 @@
 }
 
 .features-item-text {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
   font-size: 12px;
   line-height: 1.5;
   text-align: center;
-  color: #f4f7fb;
+  color: #f5f5f5;
 
   @include media(desktop) {
     font-size: 16px;
   }
 }
 
-.features-text {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
-  font-size: 16px;
-  line-height: 1.6;
-  text-align: center;
-  color: #2f343b;
-  max-width: 293px;
+.features-img {
   margin-left: auto;
   margin-right: auto;
 
   @include media(desktop) {
-    line-height: 1.5;
-    max-width: max-content;
   }
 }

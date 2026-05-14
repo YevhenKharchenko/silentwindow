@@ -1,5 +1,5 @@
 .policy-section {
-  background: #f4f7fb;
+  background: #1a1a1a;
   padding-top: 100px;
   padding-bottom: 80px;
 
@@ -10,13 +10,13 @@
 }
 
 .policy-section h1 {
-  font-family: 'Unbounded', sans-serif;
-  font-weight: 500;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
   font-size: 28px;
   line-height: 1;
   text-transform: uppercase;
   text-align: center;
-  color: #6b7280;
+  color: #a0a0a0;
   margin-bottom: 30px;
 
   @include media(desktop) {
@@ -26,12 +26,12 @@
 }
 
 .policy-section h2 {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #2f343b;
+  color: #f5f5f5;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -39,12 +39,12 @@
 }
 
 .policy-section h3 {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
   font-size: 20px;
   line-height: 1.5;
   text-transform: uppercase;
-  color: #2f343b;
+  color: #f5f5f5;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -52,11 +52,11 @@
 }
 
 .policy-section p {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
   font-size: 14px;
   line-height: 1.5;
-  color: #2f343b;
+  color: #f5f5f5;
   margin-bottom: 16px;
 
   @include media(desktop) {
@@ -64,11 +64,11 @@
 }
 
 .policy-section li {
-  font-family: 'Urbanist', sans-serif;
-  font-weight: 300;
+  font-family: 'Sora', sans-serif;
+  font-weight: 200;
   font-size: 14px;
   line-height: 1.5;
-  color: #2f343b;
+  color: #f5f5f5;
   margin-bottom: 16px;
 
   @include media(desktop) {
